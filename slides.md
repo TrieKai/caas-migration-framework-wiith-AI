@@ -25,7 +25,7 @@ css: unocss
 
 <div class="pt-8 text-gray-600">
   <div>📋 <strong>單位</strong>：數位數據暨科技發展中心 DDT - 用戶科技發展部 UT – 平台科技科 PTD</div>
-  <div class="pt-2">👨‍💻 <strong>報告人</strong>：陳盈凱 Trie</div>
+  <div class="pt-2">👨‍💻 <strong>報告人</strong>：Trie</div>
   <div class="pt-2">📅 <strong>日期</strong>：2025/08/26</div>
 </div>
 
@@ -42,18 +42,20 @@ layout: default
 <div class="grid grid-cols-2 gap-8 mt-8">
 <div>
 
-### 🎯 核心主題
-- 🏢 CaaS 介紹
-- 🔄 遷移架構
-- 📊 遷移策略
+### 🎯 核心架構
+- 🏢 CaaS 平台介紹
+- 🔄 遷移架構設計
+- 📊 遷移策略規劃
+- 🔍 程式碼品質確保流程
 
 </div>
 <div>
 
-### 💼 實際案例
-- 🛠️ 實際案例展示
-- 🎨 Figma MCP Server
-- 🎤 總結 & Q&A
+### 💼 實踐案例
+- 🗂️ 專案組織策略
+- 📝 遷移核心原則
+- 🎨 AI 工具整合實例
+- 🎤 成果總結 & Q&A
 
 </div>
 </div>
@@ -96,12 +98,29 @@ layout: two-cols
       <div class="text-sm text-gray-600">集團內各子公司（如國泰人壽、國泰世華銀行、國泰產險等）的金融服務統一於一個平台，提供跨產業的數位化金融解決方案</div>
     </div>
   </div>
+  
+  <div class="flex items-center space-x-3">
+    <div class="w-8 h-8 bg-orange-100 rounded-full flex items-center justify-center">
+      <carbon:user-multiple class="w-4 h-4 text-orange-600" />
+    </div>
+    <div class='w-fit'>
+      <div class="font-semibold">前端開發團隊</div>
+      <div class="text-sm text-gray-600">1 位正職開發人員 + 1 位委外廠商</div>
+    </div>
+  </div>
 </div>
 
 ::right::
 
-<div class="pl-8">
-  <img src="/public/images/home-screenshot.png" alt="CaaS 系統截圖" class="rounded-lg shadow-lg" />
+<div class="pl-8 relative h-full">
+  <div class="space-y-4">
+    <img src="/public/images/home-screenshot.png" alt="CaaS 系統截圖" class="rounded-lg shadow-lg" />
+      <div class="absolute bottom-2 right-2 bg-white p-1 rounded shadow-sm">
+        <a href="https://caas.cathayholdings.com" target="_blank" rel="noopener noreferrer" class="block w-fit">
+          <img src="/public/images/home-qr-code.png" alt="QR Code - 點擊開啟 CaaS 網站" class="cursor-pointer hover:opacity-80 transition-opacity" />
+        </a>
+      </div>
+  </div>
 </div>
 
 ---
@@ -111,7 +130,7 @@ layout: default
 ## 🔄 遷移架構
 
 <div class="grid grid-cols-2 gap-8 mt-6">
-<div>
+<div class="grid gap-4">
 
 ### 🎯 目標
 <div class="bg-gradient-to-r from-blue-500 to-purple-600 text-white p-4 rounded-lg">
@@ -120,7 +139,7 @@ layout: default
 </div>
 
 ### 🛠️ 實施方法
-<div class="space-y-3 mt-4">
+<div class="space-y-3">
   <div class="flex items-center space-x-3">
     <span class="w-6 h-6 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-sm font-bold">1</span>
     <span><strong>逐頁遷移</strong>：以網址為單位進行轉換</span>
@@ -179,7 +198,60 @@ layout: default
 
 ## 📊 遷移策略
 
-<img src="/public/images/migration-strategy-diagram.png" alt="遷移策略圖" class="mx-auto max-w-4xl rounded-lg shadow-2xl" />
+<div class="h-full flex items-center">
+  <img src="/public/images/migration-strategy-diagram.png" alt="遷移策略圖" class="mx-auto max-w-4xl rounded-lg shadow-2xl" />
+</div>
+
+---
+layout: two-cols
+class: "h-full"
+---
+
+## 📋 程式碼品質確保流程
+
+我們建立了完整的程式碼品質控管流程，確保遷移後的程式碼維持高標準。
+
+<div class="space-y-4">
+  <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+    <div class="flex items-center space-x-2 mb-2">
+      <carbon:test-tool class="w-5 h-5 text-blue-600" />
+      <span class="font-semibold text-blue-800">自動化測試</span>
+    </div>
+    <div class="text-sm text-blue-700">
+      包含單元測試、整合測試與端對端測試
+    </div>
+  </div>
+  
+  <div class="bg-green-50 p-4 rounded-lg border border-green-200">
+    <div class="flex items-center space-x-2 mb-2">
+      <carbon:code-reference class="w-5 h-5 text-green-600" />
+      <span class="font-semibold text-green-800">程式碼審查</span>
+    </div>
+    <div class="text-sm text-green-700">
+      透過 Pull Request 進行同儕審查
+    </div>
+  </div>
+  
+  <div class="mt-4 bg-orange-50 p-4 rounded-lg border border-orange-200">
+    <div class="flex items-center space-x-2 mb-2">
+      <carbon:book class="w-5 h-5 text-orange-600" />
+      <span class="font-semibold text-orange-800">Storybook 整合</span>
+    </div>
+    <div class="text-sm text-orange-700">
+      元件文件化與隔離測試環境
+    </div>
+  </div>
+</div>
+
+::right::
+
+<div class="grid pl-4 gap-2">
+  <img src="/public/images/code-quality-diagram.png" alt="程式碼品質控管流程圖" class="rounded-lg shadow-lg max-w-full" />
+
+  <div v-click>
+    <img src="/public/images/Storybook-screenshot.png" alt="Storybook 截圖" class="rounded-lg shadow-lg max-w-full" />
+  </div>
+</div>
 
 ---
 layout: two-cols
@@ -550,7 +622,7 @@ src/app/                         →  apps/web/app/
 
 ---
 
-## 📋 框架遷移 - 報告
+## 📋 框架遷移 - `migration-report.md`
 
 `header-migration-analysis.md`
 
@@ -1096,7 +1168,7 @@ layout: two-cols
 class: "h-full"
 ---
 
-# 🎨 實際案例 - Figma Plugin 方案
+# 🎨 實際案例 - Figma Plugin
 
 <div class="flex flex-col justify-between space-y-3">
 
@@ -1137,6 +1209,10 @@ class: "h-full"
   </div>
 </div>
 
+<a href="https://instant.pxcode.io/page/07541ca7-ddc2-4908-bc83-069b5062ab4e" target="_blank" rel="noopener noreferrer" class="block w-fit">
+  <img src="/public/images/Figma-plugin-qr-code.png" alt="QR Code - 點擊開啟 Figma Plugin" class="w-32 h-32 cursor-pointer hover:opacity-80 transition-opacity" />
+</a>
+
 </div>
 
 ::right::
@@ -1146,7 +1222,7 @@ class: "h-full"
   <div>
     <div class="text-center mb-1">
       <span class="bg-orange-100 text-orange-800 px-2 py-1 rounded-full text-xs font-medium">
-        🔧 Figma Plugin
+        🔧 Figma Plugin: px code
       </span>
     </div>
     <div class="bg-white p-1 rounded-lg shadow-sm border border-orange-200">

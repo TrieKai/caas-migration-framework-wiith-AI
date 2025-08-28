@@ -142,10 +142,14 @@ layout: default
 <div class="space-y-3">
   <div class="flex items-center space-x-3">
     <span class="w-6 h-6 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-sm font-bold">1</span>
-    <span><strong>逐頁遷移</strong>：以網址為單位進行轉換</span>
+    <span><strong>Monorepo 架構</strong>：採用統一程式碼庫管理</span>
   </div>
   <div class="flex items-center space-x-3">
     <span class="w-6 h-6 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-sm font-bold">2</span>
+    <span><strong>逐頁遷移</strong>：以網址為單位進行轉換</span>
+  </div>
+  <div class="flex items-center space-x-3">
+    <span class="w-6 h-6 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center text-sm font-bold">3</span>
     <span><strong>K8S Ingress</strong>：將網址轉導到相對應的 repository</span>
   </div>
 </div>
@@ -224,7 +228,7 @@ class: "h-full"
   
   <div class="bg-green-50 p-4 rounded-lg border border-green-200">
     <div class="flex items-center space-x-2 mb-2">
-      <carbon:code-reference class="w-5 h-5 text-green-600" />
+              <carbon:code class="w-5 h-5 text-green-600" />
       <span class="font-semibold text-green-800">程式碼審查</span>
     </div>
     <div class="text-sm text-green-700">
@@ -989,13 +993,13 @@ class: "h-full"
   </div>
   <div class="bg-purple-50 p-2 rounded-lg border border-purple-200">
     <div class="flex items-center space-x-2">
-      <carbon:cursor-1 class="w-4 h-4 text-purple-600" />
+              <carbon:code class="w-4 h-4 text-purple-600" />
       <span class="text-xs font-semibold text-purple-800">Cursor</span>
     </div>
   </div>
   <div class="bg-emerald-50 p-2 rounded-lg border border-emerald-200">
     <div class="flex items-center space-x-2">
-      <carbon:wind-stream class="w-4 h-4 text-emerald-600" />
+              <carbon:cloud class="w-4 h-4 text-emerald-600" />
       <span class="text-xs font-semibold text-emerald-800">WindSurf</span>
     </div>
   </div>
@@ -1009,36 +1013,38 @@ class: "h-full"
 
 ### ⚙️ 提供的功能
 
-<div class="space-y-3">
-  <div class="flex items-center space-x-3">
-    <code class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm font-mono">get_code</code>
-    <span class="text-sm">提取Figma設計並生成對應代碼</span>
+<div class="flex justify-between">
+  <div class="space-y-3">
+    <div class="flex items-center space-x-3">
+      <code class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm font-mono">get_code</code>
+      <span class="text-sm">提取Figma設計並生成對應代碼</span>
+    </div>
+    <div class="flex items-center space-x-3">
+      <code class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm font-mono">get_variable_defs</code>
+      <span class="text-sm">提取設計系統變量（顏色、字體、間距）</span>
+    </div>
+    <div class="flex items-center space-x-3">
+      <code class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm font-mono">get_code_connect_map</code>
+      <span class="text-sm">建立設計與代碼組件的映射關係</span>
+    </div>
+    <div class="flex items-center space-x-3">
+      <code class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm font-mono">get_image</code>
+      <span class="text-sm">提取圖片資源和圖標</span>
+    </div>
+    <div class="flex items-center space-x-3">
+      <code class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm font-mono">create_design_system_rules</code>
+      <span class="text-sm">生成結構化設計系統規則文件</span>
+    </div>
   </div>
-
-  <div class="flex items-center space-x-3">
-    <code class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm font-mono">get_variable_defs</code>
-    <span class="text-sm">提取設計系統變量（顏色、字體、間距）</span>
-  </div>
-
-  <div class="flex items-center space-x-3">
-    <code class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm font-mono">get_code_connect_map</code>
-    <span class="text-sm">建立設計與代碼組件的映射關係</span>
-  </div>
-
-  <div class="flex items-center space-x-3">
-    <code class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm font-mono">get_image</code>
-    <span class="text-sm">提取圖片資源和圖標</span>
-  </div>
-
-  <div class="flex items-center space-x-3">
-    <code class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm font-mono">create_design_system_rules</code>
-    <span class="text-sm">生成結構化設計系統規則文件</span>
-  </div>
+  <a href="https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server" target="_blank" rel="noopener noreferrer" class="block w-fit h-fit">
+    <img src="/public/images/Figma-MCP-Server-qr-code.png" alt="QR Code - 點擊開啟 Figma Plugin" class="w-32 h-32 cursor-pointer hover:opacity-80 transition-opacity" />
+  </a>
 </div>
+
 </div>
 ---
 
-# 實際案例 - VS Code with Figma MCP Server
+# 💻 實際案例 - VS Code with Figma MCP Server
 
 - VS Code MCP Server 被組織防火牆阻擋 😢
 
@@ -1265,11 +1271,109 @@ class: "h-full"
 </div>
 
 ---
+layout: default
+class: "h-full"
+---
+
+## 🎯 Key Takeaways
+
+<div class="grid grid-cols-2 gap-6 mt-6">
+
+<div class="space-y-4">
+
+<div class="bg-gradient-to-br from-purple-50 to-indigo-50 p-4 rounded-lg border border-purple-200">
+  <div class="flex items-center mb-2">
+    <carbon:checkmark-filled class="w-5 h-5 text-purple-600 mr-2" />
+    <h3 class="text-purple-800 font-bold text-base">CaaS 遷移框架成功建立</h3>
+  </div>
+  <p class="text-purple-700 text-xs leading-relaxed">
+    成功建立完整遷移框架，透過 AI 工具整合大幅提升開發效率
+  </p>
+</div>
+
+<div class="bg-gradient-to-br from-blue-50 to-cyan-50 p-4 rounded-lg border border-blue-200">
+  <div class="flex items-center mb-2">
+    <carbon:watson-machine-learning class="w-5 h-5 text-blue-600 mr-2" />
+    <h3 class="text-blue-800 font-bold text-base">AI 工具整合實戰經驗</h3>
+  </div>
+  <div class="space-y-1 text-xs">
+    <div class="flex items-center space-x-2">
+      <span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span>
+      <span class="text-blue-700"><strong>Cursor:</strong> 表現最佳，高度還原</span>
+    </div>
+    <div class="flex items-center space-x-2">
+      <span class="w-1.5 h-1.5 bg-red-500 rounded-full"></span>
+      <span class="text-blue-700"><strong>WindSurf:</strong> 嚴重幻想問題</span>
+    </div>
+    <div class="flex items-center space-x-2">
+      <span class="w-1.5 h-1.5 bg-yellow-500 rounded-full"></span>
+      <span class="text-blue-700"><strong>VS Code:</strong> 防火牆阻擋</span>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="space-y-4">
+
+<div class="bg-gradient-to-br from-emerald-50 to-teal-50 p-4 rounded-lg border border-emerald-200">
+  <div class="flex items-center mb-2">
+    <carbon:code class="w-5 h-5 text-emerald-600 mr-2" />
+    <h3 class="text-emerald-800 font-bold text-base">關鍵技術收穫</h3>
+  </div>
+  <div class="grid grid-cols-3 gap-2 text-xs">
+    <div class="text-center">
+      <div class="bg-emerald-100 p-1 rounded mb-1">
+        <carbon:api class="w-3 h-3 text-emerald-600 mx-auto" />
+      </div>
+      <span class="text-emerald-700 font-medium">MCP 協議</span>
+    </div>
+    <div class="text-center">
+      <div class="bg-emerald-100 p-1 rounded mb-1">
+        <carbon:color-palette class="w-3 h-3 text-emerald-600 mx-auto" />
+      </div>
+      <span class="text-emerald-700 font-medium">設計系統</span>
+    </div>
+    <div class="text-center">
+      <div class="bg-emerald-100 p-1 rounded mb-1">
+        <carbon:arrow-right class="w-3 h-3 text-emerald-600 mx-auto" />
+      </div>
+      <span class="text-emerald-700 font-medium">漸進遷移</span>
+    </div>
+  </div>
+</div>
+
+<div class="bg-gradient-to-br from-amber-50 to-orange-50 p-4 rounded-lg border border-amber-200">
+  <div class="flex items-center mb-2">
+    <carbon:tools class="w-5 h-5 text-amber-600 mr-2" />
+    <h3 class="text-amber-800 font-bold text-base">實用工具與流程</h3>
+  </div>
+  <div class="space-y-1 text-xs">
+    <div class="flex items-center space-x-2">
+      <carbon:document class="w-3 h-3 text-amber-600" />
+      <span class="text-amber-700">程式碼品質確保流程</span>
+    </div>
+    <div class="flex items-center space-x-2">
+      <carbon:document-blank class="w-3 h-3 text-amber-600" />
+      <span class="text-amber-700">指導文件系統</span>
+    </div>
+    <div class="flex items-center space-x-2">
+      <carbon:chart-line-smooth class="w-3 h-3 text-amber-600" />
+      <span class="text-amber-700">專案組織策略</span>
+    </div>
+  </div>
+</div>
+
+</div>
+
+</div>
+
+---
 layout: center
 class: text-center
 ---
 
-## 📊 總結 & Q&A
+## 📊 成果總結 & Q&A
 
 <div class="space-y-8 mt-8">
 
@@ -1278,19 +1382,19 @@ class: text-center
     <div class="flex items-center justify-center mb-4">
       <carbon:checkmark-filled class="w-8 h-8 text-green-600" />
     </div>
-    <h3 class="text-green-800 font-bold text-lg mb-2">成功成果</h3>
+    <h3 class="text-green-800 font-bold text-lg mb-2">專案成果</h3>
     <p class="text-green-700 text-sm">
-      成功完成 CaaS 框架部分遷移，整合 AI 工具顯著提升效率
+      成功建立 CaaS 遷移框架，透過 AI 工具整合大幅提升開發效率
     </p>
   </div>
   
   <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-6 rounded-lg border border-blue-200">
     <div class="flex items-center justify-center mb-4">
-      <carbon:growth class="w-8 h-8 text-blue-600" />
+              <carbon:chart-line class="w-8 h-8 text-blue-600" />
     </div>
-    <h3 class="text-blue-800 font-bold text-lg mb-2">技術提升</h3>
+    <h3 class="text-blue-800 font-bold text-lg mb-2">技術收穫</h3>
     <p class="text-blue-700 text-sm">
-      挑戰與解決方案增強了技術能力與問題解決能力
+      透過實戰經驗累積，深化了 MCP 協議與 AI 整合的技術能力
     </p>
   </div>
 </div>
@@ -1298,10 +1402,10 @@ class: text-center
 <div class="bg-yellow-50 p-6 rounded-lg border border-yellow-200 max-w-2xl mx-auto">
   <div class="flex items-center justify-center mb-4">
     <carbon:chat class="w-6 h-6 text-yellow-600 mr-2" />
-    <span class="text-yellow-800 font-semibold text-lg">Q&A 時間</span>
+    <span class="text-yellow-800 font-semibold text-lg">交流討論</span>
   </div>
   <p class="text-yellow-700 text-sm">
-    歡迎提出任何關於 CaaS 遷移框架或 AI 整合的問題
+    歡迎針對 CaaS 遷移策略或 AI 工具整合進行深入討論
   </p>
 </div>
 
@@ -1317,26 +1421,26 @@ class: text-center
 <div class="space-y-6 mt-12">
 
 <div class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-  感謝聆聽！
+  感謝您的參與
 </div>
 
 <div class="bg-gradient-to-r from-gray-50 to-blue-50 p-6 rounded-lg border border-gray-200 max-w-2xl mx-auto">
   <div class="flex items-center justify-center mb-4">
-    <carbon:partnership class="w-8 h-8 text-blue-600" />
+            <carbon:user-multiple class="w-8 h-8 text-blue-600" />
   </div>
   <p class="text-gray-700 text-lg">
-    期待未來在 CaaS 遷移與 AI 整合上的更多合作！
+    期待與各位在雲端架構與 AI 技術領域的持續合作與創新！
   </p>
 </div>
 
 <div class="grid grid-cols-3 gap-4 max-w-lg mx-auto mt-8">
   <div class="flex flex-col items-center space-y-2">
-    <carbon:cloud-upload class="w-6 h-6 text-blue-500" />
+            <carbon:cloud class="w-6 h-6 text-blue-500" />
     <span class="text-xs text-gray-600">框架遷移</span>
   </div>
   <div class="flex flex-col items-center space-y-2">
     <carbon:watson-machine-learning class="w-6 h-6 text-purple-500" />
-    <span class="text-xs text-gray-600">AI 整合</span>
+    <span class="text-xs text-gray-600">AI 驅動</span>
   </div>
   <div class="flex flex-col items-center space-y-2">
     <carbon:rocket class="w-6 h-6 text-green-500" />
